@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+logs/
+*.log
+fatigue_log.csv
+
+models/
+images/
+images2/
+images_test/
+
+.vscode/
