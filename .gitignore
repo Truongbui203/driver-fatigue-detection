@@ -11,3 +11,12 @@ images2/
 images_test/
 
 .vscode/
+*.pt
+*.pth
+*.mp4
+*.avi
+*.mov
+*.zip
+__pycache__/
+dataset/
+runs/
